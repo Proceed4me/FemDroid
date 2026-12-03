@@ -1,7 +1,5 @@
 <div align="center">
 
-![header](https://capsule-render.vercel.app/api?type=waving&color=ffb3d9&height=200&section=header&text=FemDroid&fontColor=ffffff&fontSize=70&animation=fadeIn&desc=soft%20%26%20tiny%20Linux%20for%20cute%20people&descSize=18&descAlignY=72)
-
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&color=FF7FB8&center=true&vCenter=true&width=480&lines=Booting+FemDroid+%3C3;nya~+uwu+%3A3;Tiny+Core%2C+but+make+it+cute;hugs+for+your+RAM+%28%3E%5E_%5E%29%3E)](https://git.io/typing-svg)
 
 ![Based on](https://img.shields.io/badge/based_on-Tiny_Core_Linux-ffb3d9?style=for-the-badge&logo=linux&logoColor=white)
